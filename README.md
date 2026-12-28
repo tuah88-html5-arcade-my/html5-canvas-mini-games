@@ -1,4 +1,4 @@
-![TUAH88 - Play Free Arcade & Puzzle Games](./TUAH88_GitHub_Cover.jpg)
+![TUAH88 Arcade & Puzzle Games](./TUAH88_GitHub_Cover.jpg)
 
 # TUAH88 – HTML5 Arcade & Puzzle Games
 
